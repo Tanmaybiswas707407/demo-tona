@@ -1,0 +1,46 @@
+Ubuntu web Server :  
+
+    1  clear
+    2  sudo apt update
+    3  sudo apt install nginx  -y
+    4  cd var/www/html
+    5  cd /var/www/html
+    6  ls
+    7  sudo rm index.nginx-debian.html
+    8  ls
+    9  sudo nano index.html
+   10  cd
+   11  history
+-----------------------------------------------------------------------------------------------------------------------------
+Amazon Linux:
+
+    1  clear
+    2  sudo yum update
+    3  sudo yum install httpd
+    4  sudo yum status  httpd
+    5  sudo systemctl status httpd
+    6  sudo systemctl start httpd
+    7  sudo systemctl enable  httpd
+    8  sudo systemctl status  httpd
+    9  history
+    11  cd /var/www/html
+   12  ls
+   13  sudo nano index.html
+   14  history
+
+---------------------------------------------------------------------------------------------------------------------------
+
+ RedHat: First go to ssh client and copy the example then open power shell/CMD  and go to download folder using cd and paste that example url
+
+    1   clear
+    2  sudo yum update
+    3  sudo yum install httpd -y
+    4  sudo systemctl status httpd
+    5  sudo systemctl start httpd
+    6   sudo systemctl enable httpd
+    7  history
+    8  cd /var/www/html
+    9  ls
+   10  sudo nano index.html
+   11  sudo vi index.html
+   12  history
